@@ -1,39 +1,23 @@
-# Maison Hearth Realty
+# Maison Hearth Realty — Front-End Website
 
-A clean, responsive real estate landing page for the fictional Maison Hearth Realty brand. The page uses a warm editorial style, accessible navigation, property highlights, testimonials, and a browser-validated demo inquiry form.
+A clean, responsive real estate landing page built for the fictional Maison Hearth Realty brand. Designed around warm editorial storytelling, clear neighborhood and property highlights, fast mobile performance, and accessible inquiry interactions.
 
-## Live demo
+## Live Demo
+[View Live Site](https://nexorawebsitecreation-gif.github.io/your-real-estate-repo/)
 
-[Open Maison Hearth Realty on GitHub Pages](https://nexorawebsitecreation-gif.github.io/your-real-estate-repo/)
+## Features
+- **Editorial Visual Design:** Warm alabaster (`#f6f3ed`) palette, `Playfair Display` and `DM Sans` typography, custom monogram badge, and responsive layout across mobile and desktop viewports.
+- **Accessible Navigation:** Skip-to-content link, ARIA-labeled mobile navigation drawer (`☰` / `×` toggle), automatic close on link selection, and `Escape`-key keyboard dismissal with focus restoration.
+- **Curated Property & Brand Sections:** Featured home cards (Willow House, The Alder Residence, Juniper Cottage), brand philosophy pillars, neighborhood testimonial, and direct contact details.
+- **Interactive Inquiry Form & Footer:** Browser-validated inquiry form (`#inquiry-form`) with topic dropdown (`Buying`, `Selling`, `Area info`, `General inquiry`), live status feedback (`#form-note`), and automatic current-year copyright updates.
 
-> To publish the site, open **Settings → Pages** in this repository and set the build source to the `main` branch and `/ (root)`. The page will be available at the demo URL after GitHub Pages finishes deploying.
+## Project Files
+- `index.html` — Semantic page structure, property showcase, brand story, testimonial, and inquiry form
+- `styles.css` — Layout, typography, color tokens, responsive breakpoints, and motion preferences
+- `script.js` — Accessible mobile navigation drawer, keyboard `Escape` handling, demo form feedback, and dynamic footer year
 
-## Project files
-
-- `index.html` — Semantic page structure, property listings, story, testimonials, and inquiry form.
-- `styles.css` — Color system, typography, responsive layouts, and reduced-motion support.
-- `script.js` — Mobile navigation behavior, demo form submission, and dynamic copyright year.
-
-## Run locally
-
+## Run Locally
 Open `index.html` directly in a browser, or start a local static server from the project folder:
 
 ```bash
 python3 -m http.server 8080
-```
-
-Then visit <http://localhost:8080>.
-
-## Interaction code
-
-The contact form is intentionally a front-end demo. It relies on native required-field and email validation, shows a confirmation message, then clears the form. It does **not** send or store personal information. To receive real inquiries, connect the form to a service such as Formspree before using it in production.
-
-```js
-inquiryForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  formNote.textContent = "Thanks for reaching out! This demo form doesn't send or store your information.";
-  inquiryForm.reset();
-});
-```
-
-The full page source is kept in the three separate project files above so it is straightforward to edit and deploy. The site uses Google Fonts and Unsplash-hosted photography, so those assets require an internet connection.
